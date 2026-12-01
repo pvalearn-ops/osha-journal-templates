@@ -5283,8 +5283,8 @@
     "RECKNO",
     "STRUCKNO"
    ],
-   "size": 29166,
-   "sha256": "ac3971cb12e46dcd4222add29dd5ae81369e17bac2d7f7e33186f1187b29ad54",
+   "size": 29154,
+   "sha256": "3fec2f612ffa62225b2b82f5a836a432365398c0b46f9351bc8b13bd3b4ef22c",
    "alias": [],
    "slots": [
     {
@@ -5390,7 +5390,7 @@
    "fit": {
     "BSNAME": 18,
     "EQNO": 18,
-    "ORG": 17,
+    "ORG": 22,
     "RECKNO": 9,
     "STRUCKNO": 9
    },
